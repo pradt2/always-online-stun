@@ -99,6 +99,7 @@ stun.comtube.com:3478
 stun.comtube.ru:3478
 stun.connecteddata.com:3478
 stun.cope.es:3478
+stun.corvaglianetworks.com:3478
 stun.counterpath.com:3478
 stun.counterpath.net:3478
 stun.cozy.org:3478
