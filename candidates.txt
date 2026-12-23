@@ -634,3 +634,5 @@ stun3.l.google.com:19305
 stun4.3cx.com:3478
 stun4.l.google.com:19302
 stun4.l.google.com:19305
+turn-eu.reachmy.dev:3478
+turn-us.reachmy.dev:3478
